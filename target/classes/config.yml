@@ -1,0 +1,27 @@
+# QuestCore Main Configuration
+# You can define streak milestones here!
+
+streak_milestones:
+  7:
+    - "MONEY:1000"
+    - "XP:200"
+    - "CRATE_KEY:RARE:1"
+  14:
+    - "MONEY:2500"
+    - "XP:500"
+    - "CRATE_KEY:EPIC:1"
+  30:
+    - "MONEY:5000"
+    - "XP:1500"
+    - "ITEM:DIAMOND:16"
+    - "CRATE_KEY:LEGENDARY:2"
+  50:
+    - "MONEY:10000"
+    - "XP:3000"
+    - "ITEM:NETHERITE_INGOT:2"
+    - "CRATE_KEY:MYTHIC:1"
+  100:
+    - "MONEY:25000"
+    - "XP:10000"
+    - "ITEM:NETHERITE_BLOCK:1"
+    - "CRATE_KEY:MYTHIC:3"

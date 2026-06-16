@@ -1,0 +1,1161 @@
+quests:
+  daily_mine_stone_0:
+    name: "Rock Breaker"
+    description:
+      - "Mine 84 Stone."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 84
+    tags:
+      - "MINE:STONE"
+    rewards:
+      - category: "money"
+        amount: 840
+      - category: "bp_xp"
+        amount: 50
+  daily_mine_dirt_1:
+    name: "Dirty Work"
+    description:
+      - "Mine 94 Dirt."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 94
+    tags:
+      - "MINE:DIRT"
+    rewards:
+      - category: "money"
+        amount: 940
+      - category: "bp_xp"
+        amount: 50
+  daily_mine_oak_log_2:
+    name: "Oak Carver"
+    description:
+      - "Mine 36 Oak Log."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 36
+    tags:
+      - "MINE:OAK_LOG"
+    rewards:
+      - category: "money"
+        amount: 360
+      - category: "bp_xp"
+        amount: 50
+  daily_mine_birch_log_3:
+    name: "Birch Borer"
+    description:
+      - "Mine 35 Birch Log."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 35
+    tags:
+      - "MINE:BIRCH_LOG"
+    rewards:
+      - category: "money"
+        amount: 350
+      - category: "bp_xp"
+        amount: 50
+  daily_mine_coal_ore_4:
+    name: "Fuel for the Fire"
+    description:
+      - "Mine 16 Coal Ore."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 16
+    tags:
+      - "MINE:COAL_ORE"
+    rewards:
+      - category: "money"
+        amount: 160
+      - category: "bp_xp"
+        amount: 50
+  daily_mine_iron_ore_5:
+    name: "Metal Worker"
+    description:
+      - "Mine 11 Iron Ore."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 11
+    tags:
+      - "MINE:IRON_ORE"
+    rewards:
+      - category: "money"
+        amount: 110
+      - category: "bp_xp"
+        amount: 50
+  daily_kill_zombie_6:
+    name: "Zombie Hunter"
+    description:
+      - "Kill 17 Zombie."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 17
+    tags:
+      - "KILL:ZOMBIE"
+    rewards:
+      - category: "money"
+        amount: 170
+      - category: "bp_xp"
+        amount: 50
+  daily_kill_skeleton_7:
+    name: "Skull Shatterer"
+    description:
+      - "Kill 11 Skeleton."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 11
+    tags:
+      - "KILL:SKELETON"
+    rewards:
+      - category: "money"
+        amount: 110
+      - category: "bp_xp"
+        amount: 50
+  daily_kill_spider_8:
+    name: "Eight-Legged Freaks"
+    description:
+      - "Kill 7 Spider."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 7
+    tags:
+      - "KILL:SPIDER"
+    rewards:
+      - category: "money"
+        amount: 70
+      - category: "bp_xp"
+        amount: 50
+  daily_kill_creeper_9:
+    name: "Green Menace"
+    description:
+      - "Kill 6 Creeper."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 6
+    tags:
+      - "KILL:CREEPER"
+    rewards:
+      - category: "money"
+        amount: 60
+      - category: "bp_xp"
+        amount: 50
+  daily_kill_cow_10:
+    name: "Beef Baron"
+    description:
+      - "Kill 14 Cow."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 14
+    tags:
+      - "KILL:COW"
+    rewards:
+      - category: "money"
+        amount: 140
+      - category: "bp_xp"
+        amount: 50
+  daily_kill_pig_11:
+    name: "Bacon Time"
+    description:
+      - "Kill 11 Pig."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 11
+    tags:
+      - "KILL:PIG"
+    rewards:
+      - category: "money"
+        amount: 110
+      - category: "bp_xp"
+        amount: 50
+  daily_kill_sheep_12:
+    name: "Wool Shearer"
+    description:
+      - "Kill 5 Sheep."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 5
+    tags:
+      - "KILL:SHEEP"
+    rewards:
+      - category: "money"
+        amount: 50
+      - category: "bp_xp"
+        amount: 50
+  daily_kill_chicken_13:
+    name: "Poultry Pummeler"
+    description:
+      - "Kill 7 Chicken."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 7
+    tags:
+      - "KILL:CHICKEN"
+    rewards:
+      - category: "money"
+        amount: 70
+      - category: "bp_xp"
+        amount: 50
+  daily_catch_fish_14:
+    name: "River King"
+    description:
+      - "Catch 14 Fish."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 14
+    tags:
+      - "FISH:ANY"
+    rewards:
+      - category: "money"
+        amount: 140
+      - category: "bp_xp"
+        amount: 50
+  daily_craft_crafting_table_15:
+    name: "Master Carpenter"
+    description:
+      - "Craft 1 Crafting Table."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 1
+    tags:
+      - "CRAFT:CRAFTING_TABLE"
+    rewards:
+      - category: "money"
+        amount: 10
+      - category: "bp_xp"
+        amount: 50
+  daily_craft_furnace_16:
+    name: "Smelter's Pride"
+    description:
+      - "Craft 5 Furnace."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 5
+    tags:
+      - "CRAFT:FURNACE"
+    rewards:
+      - category: "money"
+        amount: 50
+      - category: "bp_xp"
+        amount: 50
+  daily_craft_bread_17:
+    name: "Baker's Dozen"
+    description:
+      - "Craft 21 Bread."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 21
+    tags:
+      - "CRAFT:BREAD"
+    rewards:
+      - category: "money"
+        amount: 210
+      - category: "bp_xp"
+        amount: 50
+  daily_craft_torch_18:
+    name: "Cave Illuminator"
+    description:
+      - "Craft 41 Torch."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 41
+    tags:
+      - "CRAFT:TORCH"
+    rewards:
+      - category: "money"
+        amount: 410
+      - category: "bp_xp"
+        amount: 50
+  daily_sell_cobblestone_19:
+    name: "Stone For Sale"
+    description:
+      - "Sell 80 Cobblestone."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 80
+    tags:
+      - "SELL:COBBLESTONE"
+    rewards:
+      - category: "money"
+        amount: 800
+      - category: "bp_xp"
+        amount: 50
+  daily_sell_wheat_20:
+    name: "Harvest Moon"
+    description:
+      - "Sell 42 Wheat."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 42
+    tags:
+      - "SELL:WHEAT"
+    rewards:
+      - category: "money"
+        amount: 420
+      - category: "bp_xp"
+        amount: 50
+  daily_sell_carrot_21:
+    name: "Root Vegetable Trade"
+    description:
+      - "Sell 39 Carrot."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 39
+    tags:
+      - "SELL:CARROT"
+    rewards:
+      - category: "money"
+        amount: 390
+      - category: "bp_xp"
+        amount: 50
+  daily_sell_potato_22:
+    name: "Starch Merchant"
+    description:
+      - "Sell 56 Potato."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 56
+    tags:
+      - "SELL:POTATO"
+    rewards:
+      - category: "money"
+        amount: 560
+      - category: "bp_xp"
+        amount: 50
+  daily_mine_wheat_23:
+    name: "Harvester"
+    description:
+      - "Mine 32 Wheat."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 32
+    tags:
+      - "MINE:WHEAT"
+    rewards:
+      - category: "money"
+        amount: 320
+      - category: "bp_xp"
+        amount: 50
+  daily_mine_carrots_24:
+    name: "Carrot Harvester"
+    description:
+      - "Mine 33 Carrots."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 33
+    tags:
+      - "MINE:CARROTS"
+    rewards:
+      - category: "money"
+        amount: 330
+      - category: "bp_xp"
+        amount: 50
+  daily_mine_potatoes_25:
+    name: "Potato Farmer"
+    description:
+      - "Mine 53 Potatoes."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 53
+    tags:
+      - "MINE:POTATOES"
+    rewards:
+      - category: "money"
+        amount: 530
+      - category: "bp_xp"
+        amount: 50
+  daily_mine_sugar_cane_26:
+    name: "Sugar Rush"
+    description:
+      - "Mine 43 Sugar Cane."
+    category: "DAILY"
+    difficulty: "MEDIUM"
+    required_amount: 43
+    tags:
+      - "MINE:SUGAR_CANE"
+    rewards:
+      - category: "money"
+        amount: 430
+      - category: "bp_xp"
+        amount: 50
+  daily_kill_enderman_27:
+    name: "Ender Slayer"
+    description:
+      - "Kill 2 Enderman."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 2
+    tags:
+      - "KILL:ENDERMAN"
+    rewards:
+      - category: "money"
+        amount: 20
+      - category: "bp_xp"
+        amount: 50
+  daily_mine_gold_ore_28:
+    name: "Shiny Rocks"
+    description:
+      - "Mine 9 Gold Ore."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 9
+    tags:
+      - "MINE:GOLD_ORE"
+    rewards:
+      - category: "money"
+        amount: 90
+      - category: "bp_xp"
+        amount: 50
+  daily_sell_rotten_flesh_29:
+    name: "Questionable Goods"
+    description:
+      - "Sell 22 Rotten Flesh."
+    category: "DAILY"
+    difficulty: "EASY"
+    required_amount: 22
+    tags:
+      - "SELL:ROTTEN_FLESH"
+    rewards:
+      - category: "money"
+        amount: 220
+      - category: "bp_xp"
+        amount: 50
+  weekly_mine_diamond_ore_0:
+    name: "Diamond Miner"
+    description:
+      - "Mine 64 Diamond Ore."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 64
+    tags:
+      - "MINE:DIAMOND_ORE"
+    rewards:
+      - category: "money"
+        amount: 3200
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_mine_ancient_debris_1:
+    name: "Nether Prospector"
+    description:
+      - "Mine 20 Ancient Debris."
+    category: "WEEKLY"
+    difficulty: "MEDIUM"
+    required_amount: 20
+    tags:
+      - "MINE:ANCIENT_DEBRIS"
+    rewards:
+      - category: "money"
+        amount: 1000
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_mine_iron_ore_2:
+    name: "Iron Resolve"
+    description:
+      - "Mine 716 Iron Ore."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 716
+    tags:
+      - "MINE:IRON_ORE"
+    rewards:
+      - category: "money"
+        amount: 35800
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_mine_coal_ore_3:
+    name: "Sooty Hands"
+    description:
+      - "Mine 1368 Coal Ore."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 1368
+    tags:
+      - "MINE:COAL_ORE"
+    rewards:
+      - category: "money"
+        amount: 68400
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_kill_wither_skeleton_4:
+    name: "Fortress Cleanser"
+    description:
+      - "Kill 60 Wither Skeleton."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 60
+    tags:
+      - "KILL:WITHER_SKELETON"
+    rewards:
+      - category: "money"
+        amount: 3000
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_kill_blaze_5:
+    name: "Fire Fighter"
+    description:
+      - "Kill 156 Blaze."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 156
+    tags:
+      - "KILL:BLAZE"
+    rewards:
+      - category: "money"
+        amount: 7800
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_kill_enderman_6:
+    name: "Ender Slayer"
+    description:
+      - "Kill 166 Enderman."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 166
+    tags:
+      - "KILL:ENDERMAN"
+    rewards:
+      - category: "money"
+        amount: 8300
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_catch_legendary_7:
+    name: "Leviathan Tamer"
+    description:
+      - "Catch 13 Legendary."
+    category: "WEEKLY"
+    difficulty: "MEDIUM"
+    required_amount: 13
+    tags:
+      - "FISH:LEGENDARY"
+    rewards:
+      - category: "money"
+        amount: 650
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_catch_fish_8:
+    name: "River King"
+    description:
+      - "Catch 275 Fish."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 275
+    tags:
+      - "FISH:ANY"
+    rewards:
+      - category: "money"
+        amount: 13750
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_sell_diamond_9:
+    name: "Ice Vendor"
+    description:
+      - "Sell 111 Diamond."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 111
+    tags:
+      - "SELL:DIAMOND"
+    rewards:
+      - category: "money"
+        amount: 5550
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_sell_emerald_10:
+    name: "Green Gem Tycoon"
+    description:
+      - "Sell 155 Emerald."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 155
+    tags:
+      - "SELL:EMERALD"
+    rewards:
+      - category: "money"
+        amount: 7750
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_craft_beacon_11:
+    name: "Pyramid Architect"
+    description:
+      - "Craft 1 Beacon."
+    category: "WEEKLY"
+    difficulty: "MEDIUM"
+    required_amount: 1
+    tags:
+      - "CRAFT:BEACON"
+    rewards:
+      - category: "money"
+        amount: 50
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_craft_enchanting_table_12:
+    name: "Book and Obsidian"
+    description:
+      - "Craft 6 Enchanting Table."
+    category: "WEEKLY"
+    difficulty: "MEDIUM"
+    required_amount: 6
+    tags:
+      - "CRAFT:ENCHANTING_TABLE"
+    rewards:
+      - category: "money"
+        amount: 300
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_complete_expedition_13:
+    name: "Grand Explorer"
+    description:
+      - "Complete 5 Expedition."
+    category: "WEEKLY"
+    difficulty: "MEDIUM"
+    required_amount: 5
+    tags:
+      - "EXPEDITION:ANY"
+    rewards:
+      - category: "money"
+        amount: 250
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_complete_party_quest_14:
+    name: "Together We Stand"
+    description:
+      - "Complete 10 Party Quest."
+    category: "WEEKLY"
+    difficulty: "MEDIUM"
+    required_amount: 10
+    tags:
+      - "QUEST:PARTY"
+    rewards:
+      - category: "money"
+        amount: 500
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_kill_any_monster_15:
+    name: "Slayer of the Night"
+    description:
+      - "Kill 1885 Any Monster."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 1885
+    tags:
+      - "KILL:ANY_MONSTER"
+    rewards:
+      - category: "money"
+        amount: 94250
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_earn_money_16:
+    name: "Capitalist"
+    description:
+      - "Earn 159902 Money."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 159902
+    tags:
+      - "EARN:MONEY"
+    rewards:
+      - category: "money"
+        amount: 100000
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_craft_golden_apple_17:
+    name: "Forbidden Fruit"
+    description:
+      - "Craft 53 Golden Apple."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 53
+    tags:
+      - "CRAFT:GOLDEN_APPLE"
+    rewards:
+      - category: "money"
+        amount: 2650
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_mine_obsidian_18:
+    name: "Portal Builder"
+    description:
+      - "Mine 144 Obsidian."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 144
+    tags:
+      - "MINE:OBSIDIAN"
+    rewards:
+      - category: "money"
+        amount: 7200
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  weekly_sell_iron_ingot_19:
+    name: "Heavy Industry"
+    description:
+      - "Sell 574 Iron Ingot."
+    category: "WEEKLY"
+    difficulty: "HARD"
+    required_amount: 574
+    tags:
+      - "SELL:IRON_INGOT"
+    rewards:
+      - category: "money"
+        amount: 28700
+      - category: "bp_xp"
+        amount: 200
+      - category: "crate_key"
+        amount: 1
+        extra_data: "weekly_key"
+  monthly_earn_money_0:
+    name: "Making Bank"
+    description:
+      - "Earn 911053 Money."
+    category: "MONTHLY"
+    difficulty: "LEGENDARY"
+    required_amount: 911053
+    tags:
+      - "EARN:MONEY"
+    rewards:
+      - category: "money"
+        amount: 100000
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Making Bank"
+  monthly_catch_legendary_1:
+    name: "The Big One"
+    description:
+      - "Catch 87 Legendary."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 87
+    tags:
+      - "FISH:LEGENDARY"
+    rewards:
+      - category: "money"
+        amount: 8700
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "The Big One"
+  monthly_kill_warden_2:
+    name: "Silence the Guardian"
+    description:
+      - "Kill 9 Warden."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 9
+    tags:
+      - "KILL:WARDEN"
+    rewards:
+      - category: "money"
+        amount: 900
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Silence the Guardian"
+  monthly_kill_ender_dragon_3:
+    name: "Liberator of the End"
+    description:
+      - "Kill 10 Ender Dragon."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 10
+    tags:
+      - "KILL:ENDER_DRAGON"
+    rewards:
+      - category: "money"
+        amount: 1000
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Liberator of the End"
+  monthly_kill_wither_4:
+    name: "Three-Headed Menace"
+    description:
+      - "Kill 17 Wither."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 17
+    tags:
+      - "KILL:WITHER"
+    rewards:
+      - category: "money"
+        amount: 1700
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Three-Headed Menace"
+  monthly_mine_diamond_ore_5:
+    name: "Glistening Treasures"
+    description:
+      - "Mine 647 Diamond Ore."
+    category: "MONTHLY"
+    difficulty: "LEGENDARY"
+    required_amount: 647
+    tags:
+      - "MINE:DIAMOND_ORE"
+    rewards:
+      - category: "money"
+        amount: 64700
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Glistening Treasures"
+  monthly_mine_ancient_debris_6:
+    name: "Nether Prospector"
+    description:
+      - "Mine 117 Ancient Debris."
+    category: "MONTHLY"
+    difficulty: "LEGENDARY"
+    required_amount: 117
+    tags:
+      - "MINE:ANCIENT_DEBRIS"
+    rewards:
+      - category: "money"
+        amount: 11700
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Nether Prospector"
+  monthly_complete_daily_7:
+    name: "Everyday Hero"
+    description:
+      - "Complete 58 Daily."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 58
+    tags:
+      - "QUEST:DAILY"
+    rewards:
+      - category: "money"
+        amount: 5800
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Everyday Hero"
+  monthly_complete_weekly_8:
+    name: "Consistent Earner"
+    description:
+      - "Complete 10 Weekly."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 10
+    tags:
+      - "QUEST:WEEKLY"
+    rewards:
+      - category: "money"
+        amount: 1000
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Consistent Earner"
+  monthly_craft_epic_item_9:
+    name: "Rarity Artisan"
+    description:
+      - "Craft 6 Epic Item."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 6
+    tags:
+      - "CRAFT:EPIC_ITEM"
+    rewards:
+      - category: "money"
+        amount: 600
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Rarity Artisan"
+  monthly_craft_legendary_item_10:
+    name: "Godly Hands"
+    description:
+      - "Craft 3 Legendary Item."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 3
+    tags:
+      - "CRAFT:LEGENDARY_ITEM"
+    rewards:
+      - category: "money"
+        amount: 300
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Godly Hands"
+  monthly_sell_diamond_block_11:
+    name: "Heavy Pockets"
+    description:
+      - "Sell 108 Diamond Block."
+    category: "MONTHLY"
+    difficulty: "LEGENDARY"
+    required_amount: 108
+    tags:
+      - "SELL:DIAMOND_BLOCK"
+    rewards:
+      - category: "money"
+        amount: 10800
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Heavy Pockets"
+  monthly_sell_netherite_ingot_12:
+    name: "Scrap Dealer"
+    description:
+      - "Sell 48 Netherite Ingot."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 48
+    tags:
+      - "SELL:NETHERITE_INGOT"
+    rewards:
+      - category: "money"
+        amount: 4800
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Scrap Dealer"
+  monthly_complete_expedition_13:
+    name: "Dungeon Diver"
+    description:
+      - "Complete 26 Expedition."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 26
+    tags:
+      - "EXPEDITION:ANY"
+    rewards:
+      - category: "money"
+        amount: 2600
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Dungeon Diver"
+  monthly_mine_obsidian_14:
+    name: "Tears of the Earth"
+    description:
+      - "Mine 1000 Obsidian."
+    category: "MONTHLY"
+    difficulty: "LEGENDARY"
+    required_amount: 1000
+    tags:
+      - "MINE:OBSIDIAN"
+    rewards:
+      - category: "money"
+        amount: 100000
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Tears of the Earth"
+  monthly_kill_any_monster_15:
+    name: "Slayer of the Night"
+    description:
+      - "Kill 18257 Any Monster."
+    category: "MONTHLY"
+    difficulty: "LEGENDARY"
+    required_amount: 18257
+    tags:
+      - "KILL:ANY_MONSTER"
+    rewards:
+      - category: "money"
+        amount: 1825700
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Slayer of the Night"
+  monthly_catch_fish_16:
+    name: "Deep Sea Fisherman"
+    description:
+      - "Catch 3808 Fish."
+    category: "MONTHLY"
+    difficulty: "LEGENDARY"
+    required_amount: 3808
+    tags:
+      - "FISH:ANY"
+    rewards:
+      - category: "money"
+        amount: 380800
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Deep Sea Fisherman"
+  monthly_earn_world_token_17:
+    name: "World Traveler"
+    description:
+      - "Earn 122 World Token."
+    category: "MONTHLY"
+    difficulty: "LEGENDARY"
+    required_amount: 122
+    tags:
+      - "EARN:WORLD_TOKEN"
+    rewards:
+      - category: "money"
+        amount: 100000
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "World Traveler"
+  monthly_complete_party_quest_18:
+    name: "Team Player"
+    description:
+      - "Complete 46 Party Quest."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 46
+    tags:
+      - "QUEST:PARTY"
+    rewards:
+      - category: "money"
+        amount: 4600
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Team Player"
+  monthly_craft_beacon_19:
+    name: "Sky Beam"
+    description:
+      - "Craft 15 Beacon."
+    category: "MONTHLY"
+    difficulty: "ELITE"
+    required_amount: 15
+    tags:
+      - "CRAFT:BEACON"
+    rewards:
+      - category: "money"
+        amount: 1500
+      - category: "bp_xp"
+        amount: 600
+      - category: "crate_key"
+        amount: 3
+        extra_data: "mythic_key"
+      - category: "title"
+        amount: 1
+        extra_data: "Sky Beam"
