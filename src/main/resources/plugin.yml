@@ -1,0 +1,25 @@
+name: QuestCore
+version: '${project.version}'
+main: dev.questcore.QuestCore
+api-version: '1.21'
+authors: [ You ]
+description: The Adventure Layer for generating repeatable activities and long-term progression.
+depend: []
+softdepend:
+  - WorldCore
+  - DiscoveryCore
+  - PlaceholderAPI
+  - Parties
+  - EvenMoreFish
+  - QuickShop
+  - RevampBattlePass
+
+commands:
+  questcore:
+    description: Main command for QuestCore
+    aliases: [qc, quests, quest]
+
+permissions:
+  questcore.admin:
+    description: Allows use of admin commands for QuestCore
+    default: op
